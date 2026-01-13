@@ -140,19 +140,18 @@ Learning-first · Practice-driven · Governance-aware
 
 ---
 
-## 📞 About & Community
+## 📞 About & Learning Context
 
-### [Swamy's Tech Skills Academy](https://www.linkedin.com/company/swamy-s-tech-skills-academy) & [ShyvnTech](https://www.linkedin.com/company/shyvntech)
+This organization is stewarded by **Swamy's Tech Skills Academy** and supported by its learning ecosystem.
 
-This organization is stewarded and supported by **Swamy's Tech Skills Academy** and **ShyvnTech**. It provides a dedicated space for learning, experimentation, and skill development in modern software engineering practices.
+It exists to provide a structured, safe space for:
 
-You can connect with the community to:
+- Hands-on learning
+- Skill development through practice
+- Experimentation without production pressure
+- Knowledge sharing among learners
 
-- Engage in hands-on learning and practice
-- Explore emerging technologies and frameworks
-- Share knowledge and learning experiences
-- Participate in collaborative learning discussions
-- Access mentoring and training opportunities
+Community interaction is encouraged where it supports learning, reflection, and growth.
 
 ---
 
