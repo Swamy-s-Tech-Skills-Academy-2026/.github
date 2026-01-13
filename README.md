@@ -142,7 +142,7 @@ Learning-first · Practice-driven · Governance-aware
 
 ## 📞 About & Learning Context
 
-This organization is stewarded by **Swamy's Tech Skills Academy** and supported by its learning ecosystem.
+This organization is stewarded by **Swamy’s Tech Skills Academy** and supported by its learning ecosystem.
 
 It exists to provide a structured, safe space for:
 
@@ -155,31 +155,11 @@ Community interaction is encouraged where it supports learning, reflection, and 
 
 ---
 
-## 📝 Attribution
+## 📜 Usage Note
 
-All governance rules, standards, and organizational structures in this document are developed from first principles to foster a healthy learning environment. While informed by industry best practices and educational methodologies, the framework is intentionally designed to support learners at all stages of their journey.
-
----
-
-## 📜 License
-
-This governance document and organization structure are maintained under the [MIT License](../LICENSE).
-
-This organization is intended for **academic and educational use**.
+This document defines organizational governance and learning standards.  
+Individual repositories may define their own licenses and contribution rules where applicable.
 
 ---
 
-## 🙌 Acknowledgements
-
-- **Learning Community Members** - For embracing the growth mindset
-- **Open Source Ecosystem** - For providing accessible tools and frameworks
-- **Educational Resources** - For inspiring continuous learning practices
-- **Technology Communities** - For fostering knowledge sharing and collaboration
-
----
-
-> 🎓 **Swamy's Tech Skills Academy** — Governed and maintained by `Viswanatha Swamy P K`  
-> Dedicated to learning-first development practices and skill mastery.  
-> © 2026 Swamy's Tech Skills Academy, ShyvnTech & Srivari Software Solutions
-
-**⭐ If you find this governance framework helpful, feel free to star the repository.**
+Maintained as part of **Swamy’s Tech Skills Academy | 2024 - 2026**
