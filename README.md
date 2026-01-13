@@ -144,43 +144,43 @@ Learning-first · Practice-driven · Governance-aware
 
 ### [Swamy's Tech Skills Academy](https://www.linkedin.com/company/swamy-s-tech-skills-academy) & [ShyvnTech](https://www.linkedin.com/company/shyvntech)
 
-This repository is stewarded and supported by **Swamy's Tech Skills Academy** and **ShyvnTech**. It demonstrates enterprise-grade software development practices and serves as an educational reference for modern full-stack development with AI integration.
+This organization is stewarded and supported by **Swamy's Tech Skills Academy** and **ShyvnTech**. It provides a dedicated space for learning, experimentation, and skill development in modern software engineering practices.
 
 You can connect with the community to:
 
-- Learn enterprise architecture patterns
-- Study GenAI integration best practices
-- Explore modern web development techniques
-- Participate in knowledge-sharing discussions
+- Engage in hands-on learning and practice
+- Explore emerging technologies and frameworks
+- Share knowledge and learning experiences
+- Participate in collaborative learning discussions
 - Access mentoring and training opportunities
 
 ---
 
 ## 📝 Attribution
 
-All content in this repository is original and transformative. While inspired by various learning sources and best practices, the implementation, architecture, prompts, and documentation are created from first principles to provide a unique educational experience.
+All governance rules, standards, and organizational structures in this document are developed from first principles to foster a healthy learning environment. While informed by industry best practices and educational methodologies, the framework is intentionally designed to support learners at all stages of their journey.
 
 ---
 
 ## 📜 License
 
-This project is licensed under the [MIT License](LICENSE). See the [LICENSE](LICENSE) file for details.
+This governance document and organization structure are maintained under the [MIT License](../LICENSE).
 
-This project is intended for **academic and educational use**.
+This organization is intended for **academic and educational use**.
 
 ---
 
 ## 🙌 Acknowledgements
 
-- **Google Gemini API** - For providing the AI capabilities
-- **Flask & React Communities** - For excellent open-source frameworks
-- **PostgreSQL** - For robust database capabilities
-- **Open Source Contributors** - For the tools and libraries that made this possible
+- **Learning Community Members** - For embracing the growth mindset
+- **Open Source Ecosystem** - For providing accessible tools and frameworks
+- **Educational Resources** - For inspiring continuous learning practices
+- **Technology Communities** - For fostering knowledge sharing and collaboration
 
 ---
 
-> 🎓 **GenAI Email & Report Drafting System** — Designed and maintained by `Viswanatha Swamy P K`  
-> Demonstrating enterprise-grade architecture with Generative AI integration.  
+> 🎓 **Swamy's Tech Skills Academy** — Governed and maintained by `Viswanatha Swamy P K`  
+> Dedicated to learning-first development practices and skill mastery.  
 > © 2026 Swamy's Tech Skills Academy, ShyvnTech & Srivari Software Solutions
 
-**⭐ If you find this project useful, feel free to star the repository.**
+**⭐ If you find this governance framework helpful, feel free to star the repository.**
